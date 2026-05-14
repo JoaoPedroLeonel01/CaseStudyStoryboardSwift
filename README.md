@@ -1,6 +1,3 @@
-# CaseStudyStoryboardSwift
-Swift Storyboard Mastery - Case Study
-
 # Case Study: Swift Storyboard Navigation & Layout
 
 <p align="center">
